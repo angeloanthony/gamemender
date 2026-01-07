@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Call - GameMender</title>
+    <meta name="description" content="Schedule a free consultation with GameMender to discuss your game balance needs.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">GameMender</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#what">What We Do</a>
+                <a href="index.html#who">Who We Help</a>
+                <a href="index.html#why">Why It Works</a>
+                <a href="index.html#how">How It Works</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="booking.html" class="cta-button">Get Started</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Booking Hero Section -->
+    <section class="booking-hero">
+        <div class="container">
+            <div class="booking-hero-content">
+                <div class="booking-icon-large">📅</div>
+                <h1 class="booking-title">Book a <span class="highlight">Call</span></h1>
+                <p class="booking-subtitle">Free consultation</p>
+                <p class="booking-description">Let's discuss what's broken in your game and how we can fix it. No pressure, no sales pitch—just honest conversation about making your game better.</p>
+            </div>
+        </div>
+    </section>
+
+
+   <!-- Contact Form Section -->
+<section class="scheduler-section" id="scheduler-section">
+    <div class="container">
+        <h2 class="section-title">Schedule Your <span class="highlight">Consultation</span></h2>
+        
+        <!-- Availability Info -->
+        <div class="availability-info">
+            <div class="availability-card">
+                <div class="availability-icon">📞</div>
+                <h3>My Contact Number</h3>
+                <p class="phone-number">(535)-200-9630</p>
+                <p class="availability-note">Feel free to text</p>
+            </div>
+            
+            <div class="availability-card">
+                <div class="availability-icon">📅</div>
+                <h3>Available Hours</h3>
+                <div class="availability-schedule">
+                    <div class="schedule-item">
+                        <span class="day">Monday / Tuesday:</span>
+                        <span class="time">9:00 AM - 9:00 PM MST</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="day">Wednesday / Thusday:</span>
+                        <span class="time">4:00 PM - 9:00 PM MST</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="day">Friday / Saturday:</span>
+                        <span class="time">4:00 PM - 9:00 PM MST</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="day">Sunday:</span>
+                        <span class="time">9:00 AM - 9:00 PM MST</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <!-- Booking Form -->
+        <div class="booking-form-container">
+            <div class="form-header">
+                <h3>Submit Your Project Details</h3>
+                <p>Fill out the form below and I'll get back to you within 24 hours to confirm your consultation time.</p>
+            </div>
+            
+            <form id="bookingForm" class="booking-form" action="#" method="POST" enctype="multipart/form-data">
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name">Your Name <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required placeholder="John Smith">
+                </div>
+                
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+                
+                <!-- Phone Number -->
+                <div class="form-group">
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" required placeholder="(123) 456-7890">
+                </div>
+                
+                <!-- Preferred Day -->
+                <div class="form-group">
+                    <label for="preferred-day">Day of Meeting<span class="required">*</span></label>
+                    <select id="preferred-day" name="preferred-day" required>
+                        <option value="">Select a day...</option>
+                        <option value="monday">Monday</option>
+                        <option value="tuesday">Tuesday</option>
+                        <option value="wednesday">Wednesday</option>
+                        <option value="thursday">Thursday</option>
+                        <option value="friday">Friday</option>
+                        <option value="saturday">Saturday</option>
+                    </select>
+                </div>
+                
+                <!-- Preferred Time -->
+                <div class="form-group">
+                    <label for="preferred-time">Preferred Time <span class="required">*</span></label>
+                    <input type="text" id="preferred-time" name="preferred-time" required placeholder="4:00 PM MST">
+                </div>
+                
+                <!-- Game Title -->
+                <div class="form-group">
+                    <label for="game-title">Game Genre</label>
+                    <input type="text" id="game-title" name="game-title" placeholder="Type of Genre(s) the game is">
+                </div>
+                
+                <!-- Game Build Upload -->
+                <div class="form-group">
+                    <label for="game-build">Upload Game Build (ZIP file)</label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="game-build" name="game-build" accept=".zip" class="file-input">
+                        <label for="game-build" class="file-upload-label">
+                            <span class="file-icon">📁</span>
+                            <span class="file-text">Choose ZIP file or drag and drop</span>
+                            <span class="file-size-info">Max file size: 50GB</span>
+                        </label>
+                        <div class="file-name-display"></div>
+                    </div>
+                </div>
+                
+                <!-- Additional Details -->
+                <div class="form-group">
+                    <label for="details">What issues are you experiencing?</label>
+                    <textarea id="details" name="details" rows="5" placeholder="Tell us about difficulty spikes, progression issues, economy problems, or any other pain points..."></textarea>
+                </div>
+                
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span class="btn-text">Submit Booking Request</span>
+                        <span class="btn-icon">📤</span>
+                    </button>
+                </div>
+                
+                <!-- Form Status Message -->
+                <div id="formStatus" class="form-status"></div>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Alternative Contact Section -->
+    <section class="alt-contact-section">
+        <div class="container">
+            <div class="alt-contact-box">
+                <h3>Prefer Email or Discord?</h3>
+                <p>Not ready to schedule a call? Reach out another way:</p>
+                <div class="alt-contact-options">
+                    <a href="mailto:hello@gamemender.com" class="alt-contact-btn">
+                        <span class="alt-icon">📧</span>
+                        Email Us
+                    </a>
+                    <a href="#" class="alt-contact-btn">
+                        <span class="alt-icon">💬</span>
+                        Discord
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">GameMender</span>
+                    </a>
+                    <p>Fix what's broken. Keep what's fun.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html#what">Services</a>
+                    <a href="index.html#who">Who We Help</a>
+                    <a href="index.html#why">Why Us</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GameMender. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="booking.js"></script>
+</body>
+</html>
