@@ -35,6 +35,29 @@
                 <span></span>
             </div>
         </nav>
+        <div class="mobile-sidebar-overlay"></div>
+    <div class="mobile-sidebar">
+        <div class="mobile-sidebar-header">
+            <a href="index.html" class="logo">
+                <img src="images/gamemenderlogo.png" alt="GameMender Logo" class="logo-icon-img">
+                <span class="logo-text">GameMender</span>
+            </a>
+            <div class="mobile-menu-close">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="mobile-sidebar-links">
+            <a href="index.html#what">What We Do</a>
+            <a href="index.html#who">Who We Help</a>
+            <a href="index.html#why">Why It Works</a>
+            <a href="index.html#how">How It Works</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="booking.html" class="cta-button-mobile">Get Started</a>
+        </div>
+    </div>
     </header>
 
     <!-- Reviews Hero Section -->
@@ -448,5 +471,15 @@
     </footer>
 
     <script src="reviews.js"></script>
+    <script>
+// Highlight Reviews link on reviews page
+document.addEventListener('DOMContentLoaded', function() {
+    const reviewsLink = document.querySelector('.nav-links a[href="reviews.html"]');
+    if (reviewsLink) {
+        reviewsLink.classList.add('active');
+    }
+});
+</script>
+<script src="mobile-menu.js"></script>
 </body>
 </html>
