@@ -126,6 +126,50 @@
     }
   }
   </script>
+
+  <!-- FAQ Schema for Rich Snippets -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Why do players quit my game?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Players often quit due to invisible system failures: difficulty spikes, broken economies, or unrewarding progression loops. GameMender analyzes your data to fix these specific retention killers."
+      }
+    }, {
+      "@type": "Question",
+      "name": "Do you work with Indie Developers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, GameMender specializes in Indie and AA studios, offering project-based pricing that fits smaller budgets."
+      }
+    }, {
+      "@type": "Question",
+      "name": "How do you fix game economy inflation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We model sources and sinks to identify where currency is devaluing, then adjust costs and rewards to stabilize the economy without making the game feel grindy."
+      }
+    }, {
+      "@type": "Question",
+      "name": "What is game balance consulting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Game balance consulting involves analyzing and fixing the mathematical systems that control difficulty, progression, economy, and player retention in video games. GameMender specializes in identifying where these systems break and designing solutions that keep players engaged."
+      }
+    }, {
+      "@type": "Question",
+      "name": "How long does game balance consulting take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most projects deliver actionable fixes in days or weeks, not months. Timeline depends on project scope, but GameMender prioritizes fast turnaround to keep indie development schedules on track."
+      }
+    }]
+  }
+  </script>
 </head>
 <body>
   <!-- Header/Navigation -->
@@ -187,13 +231,15 @@
           frameborder="0" 
           scrolling="no" 
           allowtransparency="true"
-          title="GameMender showcase video"
+          loading="lazy"
+          title="GameMender Game Balance Showcase Video"
           style="border: 2px solid #00ff88; border-radius: 12px; box-shadow: 0 5px 20px rgba(0, 255, 136, 0.3); background: #0a0e27; max-width: 100%;">
         </iframe>
       </div>
       <h1 class="hero-title">
-        Fix What's <span class="glitch" data-text="Broken">Broken</span><br>
-        Keep What's <span class="highlight">Fun</span>
+        <span class="visual-text">Fix What's <span class="glitch" data-text="Broken">Broken</span><br>
+        Keep What's <span class="highlight">Fun</span></span>
+        <span class="sr-only">Game Balance Consulting & Progression Design for Indie Developers</span>
       </h1>
       <p class="hero-subtitle">
         Most games don't fail because they're bad.<br>
@@ -229,7 +275,7 @@
   <!-- What Is GameMender Section -->
   <section id="what" class="section section-what">
     <div class="container">
-      <h2 class="section-title">What Is <span class="highlight">GameMender</span>?</h2>
+      <h2 class="section-title">Game Balance Consulting: What Is <span class="highlight">GameMender</span>?</h2>
       
       <div class="intro-box">
         <p class="large-text">GameMender exists for one simple reason:</p>
@@ -263,7 +309,7 @@
       <div class="services-grid">
         <article class="service-card">
           <div class="service-icon" role="img" aria-label="Graph icon">📈</div>
-          <h3>Difficulty Curve Smoothing</h3>
+          <h3>Difficulty Curve & Difficulty Spikes Analysis</h3>
           <p>Eliminate frustrating spikes and repetitive gameplay</p>
         </article>
         
@@ -281,7 +327,7 @@
         
         <article class="service-card">
           <div class="service-icon" role="img" aria-label="Money bag icon">💰</div>
-          <h3>Economy Inflation/Deflation Repair</h3>
+          <h3>Game Economy Design & Inflation Repair</h3>
           <p>Fix broken in-game economies, including prices feeling fair for what the player is getting</p>
         </article>
         
@@ -520,10 +566,4 @@
         <p>&copy; 2026 GameMender. All rights reserved.</p>
       </div>
     </div>
-  </footer>
-
-  <script src="booking.js"></script>
-  <script src="scroll-spy.js"></script>
-  <script src="mobile-menu.js"></script>
-</body>
-</html>
+  </footer

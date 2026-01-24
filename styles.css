@@ -1785,3 +1785,33 @@ button:focus {
         color: black;
     }
 }
+
+/* ============================================
+   SEO ENHANCEMENT - Screen Reader Only
+   ============================================ */
+
+/* Hides content visually but keeps it accessible to:
+   - Screen readers (accessibility)
+   - Search engines (SEO) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Optional: Make focusable when navigated via keyboard */
+.sr-only-focusable:active,
+.sr-only-focusable:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
