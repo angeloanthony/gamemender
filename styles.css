@@ -1857,7 +1857,7 @@ button:focus {
 }
 
 /* ============================================
-   MOBILE STICKY CALL BAR (SLIM TOP VERSION)
+   MOBILE STICKY CALL BAR (ULTRA SLIM 30px)
    ============================================ */
 
 /* 1. Hide it on big screens (Computers) */
@@ -1880,17 +1880,20 @@ button:focus {
         top: 0;
         left: 0;
         width: 100%;
-        height: 40px; /* CHANGED: Reduced from 60px to 40px */
+        height: 30px; /* CHANGED: 30px Height */
         
         background-color: var(--primary); 
         color: var(--bg-dark); 
         
         text-decoration: none;
         font-weight: 800;
-        font-size: 0.95rem; /* CHANGED: Slightly smaller font to fit nicely */
+        font-size: 0.85rem; /* CHANGED: Smaller font to fit */
         z-index: 9999; 
-        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-        border-bottom: 2px solid #ffffff; 
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        border-bottom: 1px solid #ffffff; 
+        
+        /* CHANGED: Removed padding so text centers perfectly */
+        padding: 0; 
     }
 
     .mobile-sticky-bar:active {
@@ -1898,19 +1901,18 @@ button:focus {
     }
     
     /* PUSH THE MAIN HEADER DOWN */
-    /* This matches the new 40px height */
+    /* This matches the new 30px height */
     .header {
-        top: 40px !important; /* CHANGED: Matches height of green bar */
+        top: 30px !important; /* CHANGED: Matches green bar */
     }
 
     /* PUSH THE SIDEBAR MENU DOWN */
     .mobile-sidebar {
-        top: 40px !important; /* CHANGED: Matches height of green bar */
-        height: calc(100vh - 40px) !important;
-        padding-bottom: 40px;
+        top: 30px !important; /* CHANGED: Matches green bar */
+        height: calc(100vh - 30px) !important;
+        padding-bottom: 30px;
     }
     
-    /* Adjust hamburger menu position if needed */
     .mobile-menu-toggle {
         margin-top: 0;
     }
