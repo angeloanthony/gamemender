@@ -1857,13 +1857,15 @@ button:focus {
 }
 
 /* ============================================
-   MOBILE STICKY CALL BAR
+   MOBILE STICKY CALL BAR (TOP VERSION)
    ============================================ */
 
+/* 1. Hide it on big screens (Computers) */
 .mobile-sticky-bar {
-    display: none; /* Hidden on Desktop */
+    display: none; 
 }
 
+/* 2. Show it on small screens (Phones) */
 @media (max-width: 768px) {
     .mobile-sticky-bar {
         display: flex;
@@ -1871,29 +1873,41 @@ button:focus {
         justify-content: center;
         gap: 10px;
         
+        /* FIX: Stick to the Top instead of Bottom */
         position: fixed;
-        bottom: 0;
+        top: 0;
         left: 0;
         width: 100%;
+        height: 60px; /* Define exact height */
         
         background-color: var(--primary); /* GameMender Green */
-        color: var(--bg-dark); /* Dark Text for Contrast */
+        color: var(--bg-dark); 
         
-        padding: 15px;
         text-decoration: none;
         font-weight: 800;
         font-size: 1.1rem;
-        z-index: 9999; /* Sits on top of everything */
-        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.5);
-        border-top: 2px solid #ffffff;
+        z-index: 9999; /* Sit on top of everything */
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+        border-bottom: 3px solid #ffffff; /* White line under the green bar */
     }
 
     .mobile-sticky-bar:active {
         background-color: #ffffff;
     }
     
-    /* Push content up slightly so the footer isn't covered */
-    body {
-        padding-bottom: 60px; 
+    /* FIX: Push the Main Header down so the Green Bar doesn't cover the Logo */
+    .header {
+        top: 60px !important; /* Matches height of the green bar */
+    }
+    
+    /* FIX: Push the Sidebar Menu down too */
+    .mobile-sidebar {
+        top: 60px !important;
+        height: calc(100vh - 60px) !important;
+    }
+    
+    /* FIX: Push the Mobile Sidebar Header (Logo inside menu) to align nicely */
+    .mobile-sidebar-header {
+        margin-top: 0;
     }
 }
