@@ -1816,29 +1816,42 @@ button:focus {
   white-space: normal;
 }
 
-<style>
-    /* Make the phone number stand out in the nav */
-    .nav-phone {
-        color: #ffffff !important;
-        font-weight: 700;
-        margin-right: 15px;
-        text-decoration: none;
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-family: 'Inter', sans-serif;
-        transition: color 0.3s ease;
-    }
-    .nav-phone:hover {
-        color: #00ff88 !important; /* GameMender Green on hover */
-    }
-    .mobile-phone-link {
-        font-size: 1.2rem;
-        font-weight: bold;
-        color: #00ff88;
-        margin-bottom: 20px;
-        display: block;
-        text-align: center;
-        text-decoration: none;
-    }
-  </style>
+/* ============================================
+   PHONE NUMBER STYLES
+   ============================================ */
+
+.nav-phone {
+    color: var(--text-primary) !important;
+    font-weight: 700;
+    margin-right: 15px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-body);
+    transition: var(--transition-fast);
+}
+
+.nav-phone:hover {
+    color: var(--primary) !important;
+    transform: scale(1.05);
+}
+
+.mobile-phone-link {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--primary); 
+    margin-bottom: 1rem;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid var(--primary);
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(0, 255, 136, 0.1);
+}
+
+.mobile-phone-link:active {
+    background: var(--primary);
+    color: var(--bg-dark);
+}
