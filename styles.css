@@ -1857,7 +1857,7 @@ button:focus {
 }
 
 /* ============================================
-   MOBILE STICKY CALL BAR (TOP VERSION)
+   MOBILE STICKY CALL BAR (SLIM TOP VERSION)
    ============================================ */
 
 /* 1. Hide it on big screens (Computers) */
@@ -1865,49 +1865,53 @@ button:focus {
     display: none; 
 }
 
-/* 2. Show it on small screens (Phones) */
-@media (max-width: 768px) {
+/* 2. Show it on small screens (Tablets/Phones) */
+@media (max-width: 1024px) {
+    
+    /* The Green Bar Itself */
     .mobile-sticky-bar {
         display: flex;
         align-items: center;
         justify-content: center;
-        gap: 10px;
+        gap: 8px;
         
-        /* FIX: Stick to the Top instead of Bottom */
+        /* FIX: Stick to the Top */
         position: fixed;
         top: 0;
         left: 0;
         width: 100%;
-        height: 60px; /* Define exact height */
+        height: 40px; /* CHANGED: Reduced from 60px to 40px */
         
-        background-color: var(--primary); /* GameMender Green */
+        background-color: var(--primary); 
         color: var(--bg-dark); 
         
         text-decoration: none;
         font-weight: 800;
-        font-size: 1.1rem;
-        z-index: 9999; /* Sit on top of everything */
-        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
-        border-bottom: 3px solid #ffffff; /* White line under the green bar */
+        font-size: 0.95rem; /* CHANGED: Slightly smaller font to fit nicely */
+        z-index: 9999; 
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        border-bottom: 2px solid #ffffff; 
     }
 
     .mobile-sticky-bar:active {
         background-color: #ffffff;
     }
     
-    /* FIX: Push the Main Header down so the Green Bar doesn't cover the Logo */
+    /* PUSH THE MAIN HEADER DOWN */
+    /* This matches the new 40px height */
     .header {
-        top: 60px !important; /* Matches height of the green bar */
+        top: 40px !important; /* CHANGED: Matches height of green bar */
     }
-    
-    /* FIX: Push the Sidebar Menu down too */
+
+    /* PUSH THE SIDEBAR MENU DOWN */
     .mobile-sidebar {
-        top: 60px !important;
-        height: calc(100vh - 60px) !important;
+        top: 40px !important; /* CHANGED: Matches height of green bar */
+        height: calc(100vh - 40px) !important;
+        padding-bottom: 40px;
     }
     
-    /* FIX: Push the Mobile Sidebar Header (Logo inside menu) to align nicely */
-    .mobile-sidebar-header {
+    /* Adjust hamburger menu position if needed */
+    .mobile-menu-toggle {
         margin-top: 0;
     }
 }
