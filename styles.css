@@ -1855,3 +1855,45 @@ button:focus {
     background: var(--primary);
     color: var(--bg-dark);
 }
+
+/* ============================================
+   MOBILE STICKY CALL BAR
+   ============================================ */
+
+.mobile-sticky-bar {
+    display: none; /* Hidden on Desktop */
+}
+
+@media (max-width: 768px) {
+    .mobile-sticky-bar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        
+        background-color: var(--primary); /* GameMender Green */
+        color: var(--bg-dark); /* Dark Text for Contrast */
+        
+        padding: 15px;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 1.1rem;
+        z-index: 9999; /* Sits on top of everything */
+        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.5);
+        border-top: 2px solid #ffffff;
+    }
+
+    .mobile-sticky-bar:active {
+        background-color: #ffffff;
+    }
+    
+    /* Push content up slightly so the footer isn't covered */
+    body {
+        padding-bottom: 60px; 
+    }
+}
