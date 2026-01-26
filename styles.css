@@ -1815,3 +1815,30 @@ button:focus {
   clip: auto;
   white-space: normal;
 }
+
+<style>
+    /* Make the phone number stand out in the nav */
+    .nav-phone {
+        color: #ffffff !important;
+        font-weight: 700;
+        margin-right: 15px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-family: 'Inter', sans-serif;
+        transition: color 0.3s ease;
+    }
+    .nav-phone:hover {
+        color: #00ff88 !important; /* GameMender Green on hover */
+    }
+    .mobile-phone-link {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #00ff88;
+        margin-bottom: 20px;
+        display: block;
+        text-align: center;
+        text-decoration: none;
+    }
+  </style>
